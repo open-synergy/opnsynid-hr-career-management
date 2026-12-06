@@ -34,6 +34,10 @@ Work Instruction
 * `Create Employee Dicipline Type <docs/hr_dicipline_type/01-create.html>`_
 * `Edit Employee Dicipline Type <docs/hr_dicipline_type/02-edit.html>`_
 * `Delete Employee Dicipline Type <docs/hr_dicipline_type/03-delete.html>`_
+* `Create Employee Dicipline Sanction Type <docs/hr_dicipline_sanction_type/01-create.html>`_
+* `Edit Employee Dicipline Sanction Type <docs/hr_dicipline_sanction_type/02-edit.html>`_
+* `Delete Employee Dicipline Sanction Type <docs/hr_dicipline_sanction_type/03-delete.html>`_
+* `Edit Employee Sanction <docs/hr_employee_sanction/02-edit.html>`_
 * `Create Employee Dicipline Reason <docs/hr_dicipline_reason/01-create.html>`_
 * `Edit Employee Dicipline Reason <docs/hr_dicipline_reason/02-edit.html>`_
 * `Delete Employee Dicipline Reason <docs/hr_dicipline_reason/03-delete.html>`_

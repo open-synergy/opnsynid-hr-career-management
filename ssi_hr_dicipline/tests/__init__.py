@@ -5,4 +5,5 @@
 from . import test_hr_dicipline
 from . import test_ui_hr_dicipline
 from . import test_ui_hr_dicipline_type
+from . import test_ui_hr_dicipline_sanction_type
 from . import test_ui_hr_dicipline_reason

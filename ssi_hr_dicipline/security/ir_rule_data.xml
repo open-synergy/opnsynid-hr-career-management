@@ -57,4 +57,54 @@
     <field name="perm_read" eval="1" />
     <field name="perm_create" eval="1" />
 </record>
+<record id="hr_employee_sanction_internal_user_rule" model="ir.rule">
+    <field name="name">Employee Sanction - Internal Users</field>
+    <field name="model_id" ref="model_hr_employee_sanction" />
+    <field name="groups" eval="[(4, ref('base.group_user'))]" />
+    <field name="domain_force">[('employee_id', '=', user.employee_id.id)]</field>
+    <field name="perm_unlink" eval="0" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="0" />
+</record>
+
+<record id="hr_employee_sanction_direct_subordinate_rule" model="ir.rule">
+    <field
+            name="name"
+        >Employee Sanction - Responsible to direct subordinate data</field>
+    <field name="model_id" ref="model_hr_employee_sanction" />
+    <field name="groups" eval="[(4, ref('hr_dicipline_direct_subordinate_group'))]" />
+    <field
+            name="domain_force"
+        >[('employee_id.parent_id','=',user.employee_id.id)]</field>
+    <field name="perm_unlink" eval="0" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="0" />
+</record>
+
+<record id="hr_employee_sanction_all_subordinate_rule" model="ir.rule">
+    <field name="name">Employee Sanction - Responsible to all subordinate data</field>
+    <field name="model_id" ref="model_hr_employee_sanction" />
+    <field
+            name="groups"
+            eval="[(4, ref('hr_dicipline_direct_all_subordinate_group'))]"
+        />
+    <field name="domain_force">[('employee_id','child_of',user.employee_id.id)]</field>
+    <field name="perm_unlink" eval="0" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="0" />
+</record>
+
+<record id="hr_employee_sanction_company_rule" model="ir.rule">
+    <field name="name">Employee Sanction - Responsible to company data</field>
+    <field name="model_id" ref="model_hr_employee_sanction" />
+    <field name="groups" eval="[(4, ref('hr_dicipline_company_group'))]" />
+    <field name="domain_force">[('company_id','=',user.company_id.id)]</field>
+    <field name="perm_unlink" eval="0" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="0" />
+</record>
 </odoo>

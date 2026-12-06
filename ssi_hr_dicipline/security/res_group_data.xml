@@ -16,6 +16,18 @@
         />
 </record>
 
+<record id="hr_dicipline_sanction_type_group" model="res.groups">
+    <field name="name">Employee Dicipline Sanction Type</field>
+    <field
+            name="category_id"
+            ref="ssi_hr.human_resource_configurator_module_category"
+        />
+    <field
+            name="users"
+            eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"
+        />
+</record>
+
 <record id="hr_dicipline_type_group" model="res.groups">
     <field name="name">Employee Dicipline Type</field>
     <field

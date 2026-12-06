@@ -32,7 +32,11 @@
     <field name="inherit_id" ref="ssi_master_data_mixin.mixin_master_data_view_form" />
     <field name="mode">primary</field>
     <field name="arch" type="xml">
-        <data />
+        <data>
+            <xpath expr="//field[@name='code']" position="after">
+                <field name="default_sanction_type_id" />
+            </xpath>
+        </data>
     </field>
 </record>
 

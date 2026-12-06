@@ -17,6 +17,7 @@
                 <field name="employee_id" />
                 <field name="department_id" />
                 <field name="type_id" />
+                <field name="sanction_type_id" />
                 <field name="reason_ids" />
             </xpath>
             <xpath expr="//group[@name='group_by']" position="inside">
@@ -64,6 +65,7 @@
                 <field name="manager_id" optional="hide" />
                 <field name="job_id" optional="hide" />
                 <field name="type_id" />
+                <field name="sanction_type_id" optional="show" />
                 <field name="reason_ids" widget="many2many_tags" />
                 <field name="date_start" />
                 <field name="date_end" />
@@ -91,7 +93,30 @@
                 <field name="date_end" />
                 <field name="date" />
                 <field name="type_id" />
+                <field name="sanction_type_id" />
                 <field name="reason_ids" widget="many2many_tags" />
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page name="sanction" string="Sanctions">
+                    <field name="sanction_ids" colspan="4" nolabel="1">
+                        <tree create="false" delete="false">
+                            <field name="sanction_type_id" />
+                            <field name="date_start" />
+                            <field name="date_end" />
+                            <field name="state" />
+                            <field name="is_active" />
+                        </tree>
+                        <form>
+                            <group name="sanction_form_1" col="2">
+                                <field name="sanction_type_id" />
+                                <field name="date_start" />
+                                <field name="date_end" />
+                                <field name="state" />
+                                <field name="is_active" />
+                            </group>
+                        </form>
+                    </field>
+                </page>
             </xpath>
         </data>
     </field>

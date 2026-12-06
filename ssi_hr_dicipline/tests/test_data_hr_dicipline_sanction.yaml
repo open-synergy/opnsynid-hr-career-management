@@ -1,0 +1,584 @@
+options:
+  auto_refresh: true
+
+setup:
+  steps:
+    - step: "Create duration of 6 months"
+      action: "create"
+      model: "base.duration"
+      save_as: "duration_6m"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction 6 Months"
+        code: "/"
+        relative_delta_months: 6
+        number_of_days: 0
+
+    - step: "Create sanction type with duration"
+      action: "create"
+      model: "hr.dicipline_sanction_type"
+      save_as: "sanction_6m"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction 6M"
+        code: "/"
+        duration_id: "REC: duration_6m.id"
+
+    - step: "Create sanction type without duration"
+      action: "create"
+      model: "hr.dicipline_sanction_type"
+      save_as: "sanction_open"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Open"
+        code: "/"
+
+    - step: "Create dicipline type with the 6 month sanction"
+      action: "create"
+      model: "hr.dicipline_type"
+      save_as: "type_6m"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Type 6M"
+        code: "/"
+        default_sanction_type_id: "REC: sanction_6m.id"
+
+    - step: "Create dicipline type with the open sanction"
+      action: "create"
+      model: "hr.dicipline_type"
+      save_as: "type_open"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Type Open"
+        code: "/"
+        default_sanction_type_id: "REC: sanction_open.id"
+
+    - step: "Create dicipline type without sanction"
+      action: "create"
+      model: "hr.dicipline_type"
+      save_as: "type_none"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Type None"
+        code: "/"
+
+    - step: "Create dicipline reason"
+      action: "create"
+      model: "hr.dicipline_reason"
+      save_as: "dicipline_reason"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Reason"
+        code: "/"
+
+    - step: "Create employee"
+      action: "create"
+      model: "hr.employee"
+      save_as: "employee"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Employee"
+
+    - step: "Create global cancel reason"
+      action: "create"
+      model: "base.cancel_reason"
+      save_as: "cancel_reason"
+      as_user: "base.user_admin"
+      values:
+        name: "Test Sanction Cancel Reason"
+        code: "TESTSANCCANCEL"
+        global_use: true
+
+scenarios:
+  - name: "Sanction type: create with duration, clear it and unlink"
+    steps:
+      - step: "Create a sanction type with a duration"
+        action: "create"
+        model: "hr.dicipline_sanction_type"
+        save_as: "master_sanction"
+        as_user: "base.user_admin"
+        values:
+          name: "Test Master Sanction"
+          code: "/"
+          duration_id: "REC: duration_6m.id"
+      - step: "Assert the duration is set"
+        action: "assert"
+        target: "master_sanction"
+        asserts:
+          duration_id:
+            type: "m2o"
+            expected: "REC: duration_6m"
+      - step: "Clear the duration"
+        action: "write"
+        target: "master_sanction"
+        as_user: "base.user_admin"
+        values:
+          duration_id: false
+      - step: "Assert the duration is empty"
+        action: "assert"
+        target: "master_sanction"
+        asserts:
+          duration_id:
+            type: "m2o"
+            expected: false
+      - step: "Unlink the sanction type"
+        action: "unlink"
+        target: "master_sanction"
+        as_user: "base.user_admin"
+
+  - name: "Inheritance: the dicipline takes the default sanction of its type"
+    steps:
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_6m.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Assert the sanction type is inherited"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          sanction_type_id:
+            type: "m2o"
+            expected: "REC: sanction_6m"
+      - step: "Change the sanction type while draft"
+        action: "write"
+        target: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          sanction_type_id: "REC: sanction_open.id"
+      - step: "Assert the changed sanction type is kept"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          sanction_type_id:
+            type: "m2o"
+            expected: "REC: sanction_open"
+
+  - name: "Done with a duration: one sanction ending after 6 months"
+    steps:
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_6m.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Confirm the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Assert state is confirm"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Approve the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_approve_approval"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "done"
+      - step: "Find the employee sanction of the dicipline"
+        action: "search"
+        model: "hr.employee_sanction"
+        domain: [["dicipline_id", "=", "REC: dicipline.id"]]
+        save_as: "sanction"
+        expect_count: 1
+      - step: "Assert the sanction period"
+        action: "assert"
+        target: "sanction"
+        refresh: true
+        asserts:
+          sanction_type_id:
+            type: "m2o"
+            expected: "REC: sanction_6m"
+          date_start:
+            type: "value"
+            expected: "EVAL: date(2026, 1, 10)"
+          date_end:
+            type: "value"
+            expected: "EVAL: date(2026, 7, 10)"
+          state:
+            type: "value"
+            expected: "open"
+
+  - name: "Done without a duration: the sanction has no end date"
+    steps:
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_open.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Confirm the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Assert state is confirm"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Approve the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_approve_approval"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "done"
+      - step: "Find the employee sanction of the dicipline"
+        action: "search"
+        model: "hr.employee_sanction"
+        domain: [["dicipline_id", "=", "REC: dicipline.id"]]
+        save_as: "sanction"
+        expect_count: 1
+      - step: "Assert the sanction has no end date"
+        action: "assert"
+        target: "sanction"
+        refresh: true
+        asserts:
+          date_end:
+            type: "value"
+            expected: false
+          state:
+            type: "value"
+            expected: "open"
+
+  - name: "Done without a sanction type: no sanction is created"
+    steps:
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_none.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Confirm the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Assert state is confirm"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Approve the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_approve_approval"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "done"
+      - step: "Assert no sanction exists for the dicipline"
+        action: "search"
+        model: "hr.employee_sanction"
+        domain: [["dicipline_id", "=", "REC: dicipline.id"]]
+        save_as: "no_sanction"
+        expect_count: 0
+
+  - name: "Cancel from done: the sanction is cancelled, not deleted"
+    steps:
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_6m.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Confirm the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Assert state is confirm"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+      - step: "Approve the dicipline"
+        action: "call"
+        target: "dicipline"
+        method: "action_approve_approval"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "done"
+      - step: "Find the employee sanction of the dicipline"
+        action: "search"
+        model: "hr.employee_sanction"
+        domain: [["dicipline_id", "=", "REC: dicipline.id"]]
+        save_as: "sanction"
+        expect_count: 1
+      - step: "Assert state is done"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          state:
+            type: "value"
+            expected: "done"
+      - step: "Cancel through the select reason wizard"
+        action: "wizard"
+        model: "base.select_cancel_reason"
+        target: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          cancel_reason_id: "REC: cancel_reason"
+        method: "action_confirm"
+        asserts:
+          state:
+            type: "value"
+            expected: "cancel"
+      - step: "Assert the sanction is cancelled and inactive"
+        action: "assert"
+        target: "sanction"
+        refresh: true
+        asserts:
+          state:
+            type: "value"
+            expected: "cancel"
+          is_active:
+            type: "value"
+            expected: false
+      - step: "Assert the sanction is still linked to the dicipline"
+        action: "assert"
+        target: "dicipline"
+        refresh: true
+        asserts:
+          sanction_ids:
+            type: "o2m"
+            check: "count"
+            expected_count: 1
+
+  - name: "Active marker: running, expired, not yet started and cancelled"
+    steps:
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_none.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Create sanction running"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "running"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          sanction_type_id: "REC: sanction_open.id"
+          dicipline_id: "REC: dicipline.id"
+          date_start: "EVAL: (datetime.now() + timedelta(days=-10)).date()"
+          date_end: "EVAL: (datetime.now() + timedelta(days=10)).date()"
+          state: "open"
+      - step: "Create sanction expired"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "expired"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          sanction_type_id: "REC: sanction_open.id"
+          dicipline_id: "REC: dicipline.id"
+          date_start: "EVAL: (datetime.now() + timedelta(days=-30)).date()"
+          date_end: "EVAL: (datetime.now() + timedelta(days=-5)).date()"
+          state: "open"
+      - step: "Create sanction future"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "future"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          sanction_type_id: "REC: sanction_open.id"
+          dicipline_id: "REC: dicipline.id"
+          date_start: "EVAL: (datetime.now() + timedelta(days=5)).date()"
+          date_end: false
+          state: "open"
+      - step: "Create sanction cancelled"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "cancelled"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          sanction_type_id: "REC: sanction_open.id"
+          dicipline_id: "REC: dicipline.id"
+          date_start: "EVAL: (datetime.now() + timedelta(days=-10)).date()"
+          date_end: false
+          state: "cancel"
+      - step: "Assert running active flag"
+        action: "assert"
+        target: "running"
+        refresh: true
+        asserts:
+          is_active:
+            type: "value"
+            expected: true
+      - step: "Assert expired active flag"
+        action: "assert"
+        target: "expired"
+        refresh: true
+        asserts:
+          is_active:
+            type: "value"
+            expected: false
+      - step: "Assert future active flag"
+        action: "assert"
+        target: "future"
+        refresh: true
+        asserts:
+          is_active:
+            type: "value"
+            expected: false
+      - step: "Assert cancelled active flag"
+        action: "assert"
+        target: "cancelled"
+        refresh: true
+        asserts:
+          is_active:
+            type: "value"
+            expected: false
+      - step: "Search the active sanctions of the employee"
+        action: "search"
+        model: "hr.employee_sanction"
+        domain:
+          - ["employee_id", "=", "REC: employee.id"]
+          - ["is_active", "=", true]
+        save_as: "active_result"
+        expect_count: 1
+      - step: "Search the inactive sanctions of the employee"
+        action: "search"
+        model: "hr.employee_sanction"
+        domain:
+          - ["employee_id", "=", "REC: employee.id"]
+          - ["is_active", "=", false]
+        save_as: "inactive_result"
+        expect_count: 3
+
+  - name: "Negative: a document user cannot manage sanction data"
+    steps:
+      - step: "Create a document user"
+        action: "create"
+        model: "res.users"
+        save_as: "document_user"
+        values:
+          name: "Test Sanction Document User"
+          login: "test_sanction_document_user"
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_hr_dicipline.hr_dicipline_user_group",
+                ],
+              ],
+            ]
+      - step: "Create draft dicipline"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_none.id"
+          reason_ids: [[6, 0, ["REC: dicipline_reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "A user without configurator group cannot create a sanction type"
+        action: "create"
+        model: "hr.dicipline_sanction_type"
+        as_user: "document_user"
+        values:
+          name: "Test Forbidden Sanction Type"
+          code: "/"
+        expect_error:
+          type: "AccessError"
+      - step: "A document user cannot create an employee sanction"
+        action: "create"
+        model: "hr.employee_sanction"
+        as_user: "document_user"
+        values:
+          employee_id: "REC: employee.id"
+          sanction_type_id: "REC: sanction_open.id"
+          dicipline_id: "REC: dicipline.id"
+          date_start: 2026-01-10
+        expect_error:
+          type: "AccessError"

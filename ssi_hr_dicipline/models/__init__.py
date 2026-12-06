@@ -5,5 +5,8 @@
 from . import (  # noqa: F401
     hr_dicipline_reason,
     hr_dicipline_type,
+    hr_dicipline_sanction_type,
+    hr_employee_sanction,
     hr_dicipline,
+    hr_employee,
 )

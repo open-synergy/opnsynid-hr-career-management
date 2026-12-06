@@ -21,6 +21,10 @@ class TestHrDicipline(YamlTransactionCase):
         """Run the dicipline workflow and negative path scenarios."""
         self.run_yaml_scenario("test_data_hr_dicipline_workflow.yaml")
 
+    def test_sanction(self):
+        """Run the sanction master, inheritance, automation and access."""
+        self.run_yaml_scenario("test_data_hr_dicipline_sanction.yaml")
+
     @mute_logger("odoo.sql_db")
     def test_type_required(self):
         """Reject creating a dicipline without a type.
