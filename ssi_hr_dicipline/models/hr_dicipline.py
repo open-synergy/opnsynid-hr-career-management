@@ -91,6 +91,31 @@ class HrDicipline(models.Model):
         readonly=True,
         states={"draft": [("readonly", False)]},
     )
+    sanction_type_id = fields.Many2one(
+        string="Sanction Type",
+        comodel_name="hr.dicipline_sanction_type",
+        compute="_compute_sanction_type_id",
+        compute_sudo=True,
+        store=True,
+        readonly=False,
+        copy=False,
+        states={
+            "confirm": [("readonly", True)],
+            "done": [("readonly", True)],
+            "cancel": [("readonly", True)],
+            "reject": [("readonly", True)],
+        },
+        help="Sanction given by this dicipline. Proposed from the default "
+        "sanction type of the dicipline type and can be changed while "
+        "the document is a draft.",
+    )
+    sanction_ids = fields.One2many(
+        string="Sanctions",
+        comodel_name="hr.employee_sanction",
+        inverse_name="dicipline_id",
+        readonly=True,
+        help="Employee sanctions created from this dicipline.",
+    )
     reason_ids = fields.Many2many(
         string="Reason",
         comodel_name="hr.dicipline_reason",
@@ -115,6 +140,19 @@ class HrDicipline(models.Model):
         copy=False,
     )
 
+    @api.depends("type_id")
+    def _compute_sanction_type_id(self):
+        """Propose the default sanction type of the dicipline type.
+
+        Only ``type_id`` triggers the compute, so changing the master
+        data never reaches a document that is already final.
+        """
+        for record in self:
+            result = False
+            if record.type_id.default_sanction_type_id:
+                result = record.type_id.default_sanction_type_id
+            record.sanction_type_id = result
+
     @ssi_decorator.insert_on_form_view()
     def _insert_form_element(self, view_arch):
         if self._automatically_insert_view_element:
@@ -136,3 +174,48 @@ class HrDicipline(models.Model):
         ]
         res += policy_field
         return res
+
+    @ssi_decorator.post_done_action()
+    def _10_create_employee_sanction(self):
+        """Create the employee sanction when the document is done.
+
+        Nothing is created without a sanction type or when an open
+        sanction of this document already exists.
+        """
+        self.ensure_one()
+        if not self.sanction_type_id:
+            return True
+        if self.sanction_ids.filtered(lambda r: r.state == "open"):
+            return True
+        self.env["hr.employee_sanction"].create(self._prepare_employee_sanction_data())
+
+    def _prepare_employee_sanction_data(self):
+        """Prepare the values of the employee sanction.
+
+        The end date is computed once from the duration of the sanction
+        type, so later changes of the master data do not alter it.
+
+        :return: values for ``hr.employee_sanction.create``
+        :rtype: dict
+        """
+        self.ensure_one()
+        date_end = False
+        duration = self.sanction_type_id.duration_id
+        if duration:
+            date_end = duration.get_duration(self.date_start)
+        return {
+            "employee_id": self.employee_id.id,
+            "sanction_type_id": self.sanction_type_id.id,
+            "dicipline_id": self.id,
+            "date_start": self.date_start,
+            "date_end": date_end,
+            "state": "open",
+        }
+
+    @ssi_decorator.post_cancel_action()
+    def _10_cancel_employee_sanction(self):
+        """Mark the open sanctions of this document as cancelled."""
+        self.ensure_one()
+        self.sanction_ids.filtered(lambda r: r.state == "open").write(
+            {"state": "cancel"}
+        )

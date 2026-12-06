@@ -27,3 +27,5 @@
 ## Post-Condition
 
 - Status changes to **Cancelled**.
+- Every open Employee Sanction created by the record changes to **Cancelled**. It is not
+  deleted and stays in the **Sanctions** tab.

@@ -80,6 +80,22 @@ odoo.define("ssi_hr_dicipline.hr_dicipline_approve_tour", function (require) {
                     // Assertion only; do not trigger the default click action.
                 },
             },
+
+            // ── Post-Condition — An Employee Sanction is created and listed in the
+            // Sanctions tab.
+            {
+                content: "Open the Sanctions tab",
+                trigger: ".o_notebook .nav-link:contains(Sanctions)",
+                extra_trigger: "body:not(:has(.modal))",
+            },
+            {
+                content: "Employee Sanction is created and open",
+                trigger:
+                    ".o_field_widget[name='sanction_ids'] .o_data_row:contains(Open)",
+                run: function () {
+                    // Assertion only; do not trigger the default click action.
+                },
+            },
         ]
     );
 });

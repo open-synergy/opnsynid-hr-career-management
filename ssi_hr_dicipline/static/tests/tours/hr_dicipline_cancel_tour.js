@@ -102,6 +102,21 @@ odoo.define("ssi_hr_dicipline.hr_dicipline_cancel_tour", function (require) {
                     // Assertion only; do not trigger the default click action.
                 },
             },
+
+            // ── Post-Condition — The Employee Sanction is cancelled, not deleted.
+            {
+                content: "Open the Sanctions tab",
+                trigger: ".o_notebook .nav-link:contains(Sanctions)",
+                extra_trigger: "body:not(:has(.modal))",
+            },
+            {
+                content: "Employee Sanction is cancelled",
+                trigger:
+                    ".o_field_widget[name='sanction_ids'] .o_data_row:contains(Cancelled)",
+                run: function () {
+                    // Assertion only; do not trigger the default click action.
+                },
+            },
         ]
     );
 });

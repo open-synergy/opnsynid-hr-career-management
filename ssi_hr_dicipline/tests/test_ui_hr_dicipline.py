@@ -15,8 +15,15 @@ class TestUiHrDicipline(HttpSavepointCase):
         super().setUpClass()
         # Pre-Condition: admin is already in the validator group (security data),
         # which implies the user and viewer groups.
+        cls.sanction_type = cls.env["hr.dicipline_sanction_type"].create(
+            {"name": "TOUR DIC SANCTION", "code": "/"}
+        )
         cls.dicipline_type = cls.env["hr.dicipline_type"].create(
-            {"name": "TOUR DIC TYPE", "code": "/"}
+            {
+                "name": "TOUR DIC TYPE",
+                "code": "/",
+                "default_sanction_type_id": cls.sanction_type.id,
+            }
         )
         cls.dicipline_reason = cls.env["hr.dicipline_reason"].create(
             {"name": "TOUR DIC REASON", "code": "/"}
@@ -32,7 +39,10 @@ class TestUiHrDicipline(HttpSavepointCase):
         cls._prepare_dicipline("TOUR DIC EDIT")
         cls._prepare_dicipline("TOUR DIC DELETE")
         cls._prepare_dicipline("TOUR DIC CONFIRM")
-        cls._prepare_dicipline("TOUR DIC CANCEL")
+        # The cancel tour starts from a Done record that owns an open sanction.
+        cancel = cls._prepare_dicipline("TOUR DIC CANCEL")
+        cancel.with_context(bypass_policy_check=True).action_confirm()
+        cancel.with_context(bypass_policy_check=True).action_done()
         for name in ("TOUR DIC APPROVE", "TOUR DIC REJECT"):
             cls._prepare_dicipline(name).with_context(
                 bypass_policy_check=True

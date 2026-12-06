@@ -67,6 +67,16 @@ odoo.define("ssi_hr_dicipline.hr_dicipline_type_create_tour", function (require)
                 trigger: ".o_field_widget[name='code']",
                 run: "text /",
             },
+            {
+                content: "Select the Default Sanction Type",
+                trigger: ".o_field_many2one[name='default_sanction_type_id'] input",
+                run: "text TOUR SANC DEFAULT",
+            },
+            {
+                content: "Pick the Default Sanction Type from the dropdown",
+                trigger: ".ui-autocomplete .ui-menu-item a:contains(TOUR SANC DEFAULT)",
+                in_modal: false,
+            },
 
             // ── Flow 4 — Click Save.
             {

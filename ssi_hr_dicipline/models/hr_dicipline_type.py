@@ -15,3 +15,8 @@ class HrDiciplineType(models.Model):
     name = fields.Char(
         string="Employee Dicipline Reason",
     )
+    default_sanction_type_id = fields.Many2one(
+        string="Default Sanction Type",
+        comodel_name="hr.dicipline_sanction_type",
+        help="Sanction type proposed on a dicipline document of this type.",
+    )

@@ -13,6 +13,9 @@ class TestUiHrDiciplineType(HttpSavepointCase):
     def setUpClass(cls):
         """Prepare the master data records the tours start from."""
         super().setUpClass()
+        cls.env["hr.dicipline_sanction_type"].create(
+            {"name": "TOUR SANC DEFAULT", "code": "/"}
+        )
         for name in ("TOUR DICT EDIT", "TOUR DICT DELETE"):
             cls.env["hr.dicipline_type"].create({"name": name, "code": "/"})
 

@@ -69,6 +69,18 @@
                 type="text/javascript"
                 src="/ssi_hr_dicipline/static/tests/tours/hr_dicipline_reason_delete_tour.js"
             />
+            <script
+                type="text/javascript"
+                src="/ssi_hr_dicipline/static/tests/tours/hr_dicipline_sanction_type_create_tour.js"
+            />
+            <script
+                type="text/javascript"
+                src="/ssi_hr_dicipline/static/tests/tours/hr_dicipline_sanction_type_edit_tour.js"
+            />
+            <script
+                type="text/javascript"
+                src="/ssi_hr_dicipline/static/tests/tours/hr_dicipline_sanction_type_delete_tour.js"
+            />
         </xpath>
     </template>
 </odoo>

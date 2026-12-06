@@ -27,5 +27,9 @@
 
 - If all approval levels are fulfilled, status changes to **Done** automatically.
 - Document number is generated.
+- If **Sanction Type** is filled in, one Employee Sanction is created for the employee,
+  starting on **Date Start**. Its end date is **Date Start** plus the duration of the
+  sanction type, or empty when the sanction type has no duration. It is listed in the
+  **Sanctions** tab.
 - If there are still pending approval levels, status remains **Waiting for Approval**
   and the next level becomes pending.

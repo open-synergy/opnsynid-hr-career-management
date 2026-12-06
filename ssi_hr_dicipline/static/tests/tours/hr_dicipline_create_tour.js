@@ -125,6 +125,16 @@ odoo.define("ssi_hr_dicipline.hr_dicipline_create_tour", function (require) {
                     // Assertion only; do not trigger the default click action.
                 },
             },
+            // ── Post-Condition — Sanction Type holds the default sanction of the
+            // selected Type (prepared in setUpClass).
+            {
+                content: "Sanction Type is filled from the Type",
+                trigger:
+                    ".o_form_view.o_form_readonly .o_field_widget[name='sanction_type_id']:contains(TOUR DIC SANCTION)",
+                run: function () {
+                    // Assertion only; do not trigger the default click action.
+                },
+            },
         ]
     );
 });
