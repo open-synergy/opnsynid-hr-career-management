@@ -1,0 +1,1099 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_dicipline
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Indonesian\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__active
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__active
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__active
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__is_active
+msgid "Active Today"
+msgstr "Aktif Hari Ini"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_direct_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Setujui'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Mengisi Nomor Dokumen Manual"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan pembatalan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Batal'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_dicipline__state__cancel
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_employee_sanction__state__cancel
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__is_active
+msgid ""
+"Checked when the sanction is open, has started and has not ended as of today."
+msgstr ""
+"Dicentang bila sanksi berstatus terbuka, sudah dimulai, dan belum berakhir "
+"per hari ini."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__code
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__code
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__company_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__company_id
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__company_id
+msgid "Company of the dicipline document that created the sanction."
+msgstr "Perusahaan dari dokumen disiplin yang membuat sanksi."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan yang memiliki dokumen\n"
+"\n"
+"* Otomatis diisi dengan perusahaan pengguna.\n"
+"  Perusahaan default dapat diubah"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Konfirmasi'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__create_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__create_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__create_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__create_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_dicipline
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_search
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__date
+msgid "Date Dicipline"
+msgstr "Tanggal Disiplin"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__date_end
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__date_end
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_search
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__date_start
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__date_start
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_search
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__date_end
+msgid "Date the sanction ends. Empty means no end date."
+msgstr "Tanggal sanksi berakhir. Kosong berarti tanpa tanggal berakhir."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__date_start
+msgid "Date the sanction starts."
+msgstr "Tanggal sanksi dimulai."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__default_sanction_type_id
+msgid "Default Sanction Type"
+msgstr "Jenis Sanksi Bawaan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__department_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_search
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__dicipline_id
+msgid "Dicipline"
+msgstr "Disiplin"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__dicipline_id
+msgid "Dicipline document that created the sanction."
+msgstr "Dokumen disiplin yang membuat sanksi."
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_direct_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__display_name
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__display_name
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__display_name
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__display_name
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_dicipline__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan Selesai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan mengeksekusi tombol 'Selesai'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_dicipline__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__duration_id
+msgid "Duration"
+msgstr "Durasi"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__duration_id
+msgid ""
+"Duration of a sanction of this type, counted from the start date of the "
+"dicipline document. Leave empty for a sanction without an end date."
+msgstr ""
+"Durasi sanksi jenis ini, dihitung dari tanggal mulai dokumen disiplin. "
+"Kosongkan untuk sanksi tanpa tanggal berakhir."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model,name:ssi_hr_dicipline.model_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__employee_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model,name:ssi_hr_dicipline.model_hr_dicipline
+#: model:ir.module.category,name:ssi_hr_dicipline.hr_employee_dicipline_data_ownership_module_category
+#: model:ir.module.category,name:ssi_hr_dicipline.hr_employee_dicipline_module_category
+msgid "Employee Dicipline"
+msgstr "Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model,name:ssi_hr_dicipline.model_hr_dicipline_reason
+#: model:ir.model,name:ssi_hr_dicipline.model_hr_dicipline_type
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__name
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__name
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_reason_group
+msgid "Employee Dicipline Reason"
+msgstr "Alasan Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.actions.act_window,name:ssi_hr_dicipline.hr_dicipline_reason_action
+#: model:ir.ui.menu,name:ssi_hr_dicipline.hr_dicipline_reason_menu
+msgid "Employee Dicipline Reasons"
+msgstr "Alasan Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model,name:ssi_hr_dicipline.model_hr_dicipline_sanction_type
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__name
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_sanction_type_group
+msgid "Employee Dicipline Sanction Type"
+msgstr "Jenis Sanksi Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.actions.act_window,name:ssi_hr_dicipline.hr_dicipline_sanction_type_action
+#: model:ir.ui.menu,name:ssi_hr_dicipline.hr_dicipline_sanction_type_menu
+msgid "Employee Dicipline Sanction Types"
+msgstr "Jenis Sanksi Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_type_group
+msgid "Employee Dicipline Type"
+msgstr "Jenis Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.actions.act_window,name:ssi_hr_dicipline.hr_dicipline_type_action
+#: model:ir.ui.menu,name:ssi_hr_dicipline.hr_dicipline_type_menu
+msgid "Employee Dicipline Types"
+msgstr "Jenis Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.actions.act_window,name:ssi_hr_dicipline.hr_dicipline_action
+#: model:ir.ui.menu,name:ssi_hr_dicipline.hr_dicipline_menu
+msgid "Employee Diciplines"
+msgstr "Disiplin Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model,name:ssi_hr_dicipline.model_hr_employee_sanction
+msgid "Employee Sanction"
+msgstr "Sanksi Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.actions.act_window,name:ssi_hr_dicipline.hr_employee_sanction_action
+#: model:ir.ui.menu,name:ssi_hr_dicipline.hr_employee_sanction_menu
+msgid "Employee Sanctions"
+msgstr "Sanksi Karyawan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__sanction_ids
+msgid "Employee sanctions created from this dicipline."
+msgstr "Sanksi karyawan yang dibuat dari disiplin ini."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__employee_id
+msgid "Employee who receives the sanction."
+msgstr "Karyawan yang menerima sanksi."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__employee_partner_id
+msgid ""
+"Enter here the private address of the employee, not the one linked to your "
+"company."
+msgstr ""
+"Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan "
+"perusahaan Anda."
+
+#. module: ssi_hr_dicipline
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "Expired"
+msgstr "Kedaluwarsa"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
+
+#. module: ssi_hr_dicipline
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "Group By"
+msgstr "Kelompokkan Berdasarkan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee__id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__message_needaction
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__message_unread
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__message_needaction
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__message_unread
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_needaction
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_unread
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__message_needaction
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__message_unread
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__message_needaction
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__message_has_error
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__message_has_error
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_has_error
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__message_has_error
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan memiliki kesalahan pengiriman."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline____last_update
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason____last_update
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type____last_update
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type____last_update
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee____last_update
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__write_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__write_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__write_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__write_date
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__manager_id
+msgid "Manager"
+msgstr "Manajer"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengedit nomor dokumen"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__active
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__active
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi "
+"diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__code
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__code
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Template penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__note
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__note
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__note
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_employee_sanction__state__open
+msgid "Open"
+msgstr "Terbuka"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__state
+msgid ""
+"Open: the sanction is recorded. Cancelled: the dicipline document that "
+"created it was cancelled."
+msgstr ""
+"Terbuka: sanksi tercatat. Dibatalkan: dokumen disiplin yang membuatnya telah "
+"dibatalkan."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__reason_ids
+msgid "Reason"
+msgstr "Alasan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan penolakan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Tolak'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__rejected
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_dicipline__state__reject
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna yang Bertanggung Jawab"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Mulai Ulang "
+"Persetujuan'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang'"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__sanction_type_id
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__sanction_type_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "Sanction Type"
+msgstr "Jenis Sanksi"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__sanction_type_id
+msgid ""
+"Sanction given by this dicipline. Proposed from the default sanction type of "
+"the dicipline type and can be changed while the document is a draft."
+msgstr ""
+"Sanksi yang diberikan oleh disiplin ini. Diusulkan dari jenis sanksi bawaan "
+"pada jenis disiplin dan dapat diubah selama dokumen masih draf."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__default_sanction_type_id
+msgid "Sanction type proposed on a dicipline document of this type."
+msgstr "Jenis sanksi yang diusulkan pada dokumen disiplin berjenis ini."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__sanction_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee__employee_sanction_ids
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_view_form
+msgid "Sanctions"
+msgstr "Sanksi"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee__employee_sanction_ids
+msgid "Sanctions recorded for this employee."
+msgstr "Sanksi yang tercatat untuk karyawan ini."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__state
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__state
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_employee_sanction_view_search
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__activity_state
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__activity_state
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_state
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah berlalu\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draft'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat "
+"menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__type_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_dicipline.hr_dicipline_view_search
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__sanction_type_id
+msgid "Type of the sanction."
+msgstr "Jenis sanksi."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan Belum Dibaca"
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pembuat dapat berbeda dengan penanggung jawab\n"
+"* Otomatis diisi dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab default dapat diubah."
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab meninjau dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi, peninjau tidak sama dengan penyetuju"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_viewer_group
+msgid "Viewer"
+msgstr "Peninjau"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields.selection,name:ssi_hr_dicipline.selection__hr_dicipline__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_reason__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_sanction_type__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline_type__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_employee_sanction__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_reason__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_sanction_type__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline_type__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_employee_sanction__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_dicipline
+#: model:ir.model.fields,help:ssi_hr_dicipline.field_hr_dicipline__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
