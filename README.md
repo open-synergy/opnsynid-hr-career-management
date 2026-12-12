@@ -29,7 +29,7 @@ addon | version | maintainers | summary
 [ssi_hr_dicipline](ssi_hr_dicipline/) | 14.0.1.3.1 |  | Employee Dicipline
 [ssi_hr_dicipline_documenso_signing](ssi_hr_dicipline_documenso_signing/) | 14.0.2.0.2 |  | HR Discipline - Documenso Signing Integration
 [ssi_hr_dicipline_operating_unit](ssi_hr_dicipline_operating_unit/) | 14.0.1.0.2 |  | Employee Dicipline + Operating Unit
-[ssi_hr_dicipline_work_log](ssi_hr_dicipline_work_log/) | 14.0.1.0.1 |  | Employee Dicipline - Work Log Integration
+[ssi_hr_dicipline_work_log](ssi_hr_dicipline_work_log/) | 14.0.1.0.2 |  | Employee Dicipline - Work Log Integration
 
 [//]: # (end addons)
 
