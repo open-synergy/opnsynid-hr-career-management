@@ -1,0 +1,1359 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_career_transition
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Indonesian\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_hr_career_transition
+#: code:addons/ssi_hr_career_transition/models/employee_career_transition.py:0
+#, python-format
+msgid ""
+"\n"
+"                        Context: Validation Error\n"
+"                        Database ID: %s\n"
+"                        Problem: Effective date on archieve data cannot be "
+"greater than %s\n"
+"                        Solution: Change the effective date or please "
+"contact HR\n"
+"                        "
+msgstr ""
+"\n"
+"                        Konteks: Kesalahan Validasi\n"
+"                        ID Basis Data: %s\n"
+"                        Masalah: Tanggal efektif pada data arsip tidak boleh "
+"lebih besar dari %s\n"
+"                        Solusi: Ubah tanggal efektif atau hubungi HR\n"
+"                        "
+
+#. module: ssi_hr_career_transition
+#: code:addons/ssi_hr_career_transition/models/employee_career_transition.py:0
+#, python-format
+msgid ""
+"\n"
+"                        Context: Validation Error\n"
+"                        Database ID: %s\n"
+"                        Problem: Effective date on non-archieve data must be "
+"greater than %s\n"
+"                        Solution: Change the effective date or please "
+"contact HR\n"
+"                        "
+msgstr ""
+"\n"
+"                        Konteks: Kesalahan Validasi\n"
+"                        ID Basis Data: %s\n"
+"                        Masalah: Tanggal efektif pada data non-arsip harus "
+"lebih besar dari %s\n"
+"                        Solusi: Ubah tanggal efektif atau hubungi HR\n"
+"                        "
+
+#. module: ssi_hr_career_transition
+#: code:addons/ssi_hr_career_transition/models/employee_career_transition.py:0
+#, python-format
+msgid ""
+"\n"
+"                        Context: Validation Error\n"
+"                        Database ID: %s\n"
+"                        Problem: This transaction has exceeded the limit %s\n"
+"                        Solution: Change the limit or please contact HR\n"
+"                        "
+msgstr ""
+"\n"
+"                        Konteks: Kesalahan Validasi\n"
+"                        ID Basis Data: %s\n"
+"                        Masalah: Transaksi ini telah melebihi batas %s\n"
+"                        Solusi: Ubah batas atau hubungi HR\n"
+"                        "
+
+#. module: ssi_hr_career_transition
+#: code:addons/ssi_hr_career_transition/models/employee_career_transition.py:0
+#, python-format
+msgid ""
+"\n"
+"                    Context: Cancel employee career transition\n"
+"                    Database ID: %s\n"
+"                    Problem: Employee career transition is not latest "
+"transition\n"
+"                    Solution: Find and cancel latest transition first\n"
+"                    "
+msgstr ""
+"\n"
+"                    Konteks: Batalkan transisi karier karyawan\n"
+"                    ID Basis Data: %s\n"
+"                    Masalah: Transisi karier karyawan bukan transisi "
+"terakhir\n"
+"                    Solusi: Cari dan batalkan transisi terakhir terlebih "
+"dahulu\n"
+"                    "
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__allowed_employment_status_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__allowed_employment_status_ids
+msgid "Allowed Employment Status"
+msgstr "Status Kepegawaian yang Diizinkan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__allowed_reason_ids
+msgid "Allowed Reasons"
+msgstr "Alasan yang Diizinkan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Setujui'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__archieve
+msgid "Archieve"
+msgstr "Arsip"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Mengisi Nomor Dokumen Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan pembatalan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Batal'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__employee_career_transition__state__cancel
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.actions.act_window,name:ssi_hr_career_transition.employee_career_transition_action
+#: model:ir.model,name:ssi_hr_career_transition.model_employee_career_transition
+#: model:ir.ui.menu,name:ssi_hr_career_transition.employee_career_transition_menu
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.res_company_view_form
+msgid "Career Transition"
+msgstr "Transisi Karier"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+msgid "Career Transition Detail"
+msgstr "Detail Transisi Karier"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__type_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__name
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__type_id
+msgid "Career Transition Type"
+msgstr "Jenis Transisi Karier"
+
+#. module: ssi_hr_career_transition
+#: model:ir.actions.act_window,name:ssi_hr_career_transition.employee_career_transition_type_action
+#: model:ir.ui.menu,name:ssi_hr_career_transition.employee_career_transition_type_menu
+msgid "Career Transition Types"
+msgstr "Jenis Transisi Karier"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__career_transition_ids
+msgid "Career Transitions"
+msgstr "Transisi Karier"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__change_company
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__change_company
+msgid "Change Company"
+msgstr "Ubah Perusahaan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__change_department
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__change_department
+msgid "Change Department"
+msgstr "Ubah Departemen"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__change_employment_status
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__change_employment_status
+msgid "Change Employee Status"
+msgstr "Ubah Status Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__change_job_grade
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__change_job_grade
+msgid "Change Job Grade"
+msgstr "Ubah Golongan Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__change_job
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__change_job
+msgid "Change Job Position"
+msgstr "Ubah Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__change_parent
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__change_parent
+msgid "Change Manager"
+msgstr "Ubah Manajer"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+msgid "Change Policy"
+msgstr "Kebijakan Perubahan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model,name:ssi_hr_career_transition.model_res_company
+msgid "Companies"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__company_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__company_id
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_company_group
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Seluruh Perusahaan Turunan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan yang memiliki dokumen\n"
+"\n"
+"* Otomatis diisi dengan perusahaan pengguna.\n"
+"  Perusahaan default dapat diubah"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Konfirmasi'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__contract
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.res_company_view_form
+msgid "Contract"
+msgstr "Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__contract_career_transition_id
+msgid "Contract Career Transition"
+msgstr "Transisi Karier Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Contract Date End"
+msgstr "Tanggal Berakhir Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Contract Date Start"
+msgstr "Tanggal Mulai Kontrak"
+
+#. module: ssi_hr_career_transition
+#: code:addons/ssi_hr_career_transition/models/employee_career_transition.py:0
+#, python-format
+msgid "Contract Date end must be greater than Contract Date Start"
+msgstr "Tanggal Berakhir Kontrak harus lebih besar dari Tanggal Mulai Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__date_contract_end
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__date_contract_end
+msgid "Contract End Date"
+msgstr "Tanggal Berakhir Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__date_contract_start
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__date_contract_start
+msgid "Contract Start Date"
+msgstr "Tanggal Mulai Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company__contract_transition_type_id
+msgid "Contract Transition Type"
+msgstr "Jenis Transisi Kontrak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__create_date
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__create_date
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_type_view_form
+msgid "Data To Change"
+msgstr "Data yang Diubah"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__default_employment_status_id
+msgid "Default Employment Status"
+msgstr "Status Kepegawaian Bawaan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__department_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__department_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__note
+msgid "Description"
+msgstr "Deskripsi"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__display_name
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__display_name
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__display_name
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__employee_career_transition__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan Selesai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan mengeksekusi tombol 'Selesai'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__employee_career_transition__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__effective_date
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_search
+msgid "Effective Date"
+msgstr "Tanggal Efektif"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model,name:ssi_hr_career_transition.model_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_search
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.module.category,name:ssi_hr_career_transition.employee_career_transition_configurator_module_category
+msgid "Employee Career Transition - Configurator"
+msgstr "Transisi Karier Karyawan - Konfigurator"
+
+#. module: ssi_hr_career_transition
+#: model:ir.module.category,name:ssi_hr_career_transition.employee_career_transition_data_ownership_module_category
+msgid "Employee Career Transition - Data Ownership"
+msgstr "Transisi Karier Karyawan - Kepemilikan Data"
+
+#. module: ssi_hr_career_transition
+#: model:ir.module.category,name:ssi_hr_career_transition.employee_career_transition_workflow_module_category
+msgid "Employee Career Transition - Workflow"
+msgstr "Transisi Karier Karyawan - Alur Kerja"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model,name:ssi_hr_career_transition.model_employee_career_transition_type
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_type_group
+msgid "Employee Career Transition Type"
+msgstr "Jenis Transisi Karier Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model,name:ssi_hr_career_transition.model_employee_career_transition_type_reason
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_type_reason_group
+msgid "Employee Career Transition Type Reason"
+msgstr "Alasan Jenis Transisi Karier Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__employment_status_id
+msgid "Employee Status"
+msgstr "Status Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Employment Status"
+msgstr "Status Kepegawaian"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__employee_partner_id
+msgid ""
+"Enter here the private address of the employee, not the one linked to your "
+"company."
+msgstr ""
+"Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan "
+"perusahaan Anda."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__hr_employee__work_information_method__career_transition
+msgid "From Career Transition"
+msgstr "Dari Transisi Karier"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_type_view_form
+msgid "General"
+msgstr "Umum"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__message_needaction
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__message_unread
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__message_needaction
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__message_has_error
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan memiliki kesalahan pengiriman."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__job_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Job"
+msgstr "Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__job_grade_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Job Grade"
+msgstr "Golongan Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__join
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.res_company_view_form
+msgid "Join"
+msgstr "Bergabung"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__join_career_transition_id
+msgid "Join Career Transition"
+msgstr "Transisi Karier Bergabung"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__date_join
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Join Date"
+msgstr "Tanggal Bergabung"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company__join_transition_type_id
+msgid "Join Transition Type"
+msgstr "Jenis Transisi Bergabung"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition____last_update
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type____last_update
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason____last_update
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee____last_update
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__write_date
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__write_date
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__latest_career_transition_id
+msgid "Latest Career Transition"
+msgstr "Transisi Karier Terakhir"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__limit
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__limit
+msgid "Limit"
+msgstr "Batas"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__manager_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__parent_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Manager"
+msgstr "Manajer"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__hr_employee__work_information_method__manual
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Manual"
+msgstr "Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_company_id
+msgid "Manual Company"
+msgstr "Perusahaan Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_date_contract_end
+msgid "Manual Contract End Date"
+msgstr "Tanggal Berakhir Kontrak Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_date_contract_start
+msgid "Manual Contract Start Date"
+msgstr "Tanggal Mulai Kontrak Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_department_id
+msgid "Manual Department"
+msgstr "Departemen Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_employment_status_id
+msgid "Manual Employee Status"
+msgstr "Status Karyawan Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_job_id
+msgid "Manual Job"
+msgstr "Jabatan Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_job_grade_id
+msgid "Manual Job Grade"
+msgstr "Golongan Jabatan Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_date_join
+msgid "Manual Join Date"
+msgstr "Tanggal Bergabung Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_parent_id
+msgid "Manual Manager"
+msgstr "Manajer Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_date_permanent
+msgid "Manual Permanent Date"
+msgstr "Tanggal Pengangkatan Tetap Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__manual_date_termination
+msgid "Manual Termination Date"
+msgstr "Tanggal Pemberhentian Manual"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengedit nomor dokumen"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi "
+"diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Template penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Method"
+msgstr "Metode"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+msgid "New"
+msgstr "Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__new_company_id
+msgid "New Company"
+msgstr "Perusahaan Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__new_department_id
+msgid "New Department"
+msgstr "Departemen Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__new_employment_status_id
+msgid "New Employment Status"
+msgstr "Status Kepegawaian Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__new_job_grade_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+msgid "New Job Grade"
+msgstr "Golongan Jabatan Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__new_job_id
+msgid "New Job Position"
+msgstr "Jabatan Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__new_parent_id
+msgid "New Manager"
+msgstr "Manajer Baru"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__note
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__permanent
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.res_company_view_form
+msgid "Permanent"
+msgstr "Tetap"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__permanent_career_transition_id
+msgid "Permanent Career Transition"
+msgstr "Transisi Karier Tetap"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__date_permanent
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Permanent Date"
+msgstr "Tanggal Pengangkatan Tetap"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company__permanent_transition_type_id
+msgid "Permanent Transition Type"
+msgstr "Jenis Transisi Tetap"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_form
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__previous_company_id
+msgid "Previous Company"
+msgstr "Perusahaan Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__previous_department_id
+msgid "Previous Department"
+msgstr "Departemen Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__previous_employment_status_id
+msgid "Previous Employment Status"
+msgstr "Status Kepegawaian Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__previous_job_grade_id
+msgid "Previous Job Grade"
+msgstr "Golongan Jabatan Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__previous_job_id
+msgid "Previous Job Position"
+msgstr "Jabatan Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__previous_parent_id
+msgid "Previous Manager"
+msgstr "Manajer Sebelumnya"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__reason_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type_reason__name
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_type_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_search
+msgid "Reason"
+msgstr "Alasan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__reason_ids
+msgid "Reasons"
+msgstr "Alasan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan penolakan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Tolak'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__rejected
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__employee_career_transition__state__reject
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_company
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_company
+msgid "Require Company"
+msgstr "Wajib Perusahaan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_department
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_department
+msgid "Require Department"
+msgstr "Wajib Departemen"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_employment_status
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_employment_status
+msgid "Require Employee Status"
+msgstr "Wajib Status Karyawan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_job_grade
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_job_grade
+msgid "Require Job Grade"
+msgstr "Wajib Golongan Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_job
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_job
+msgid "Require Job Position"
+msgstr "Wajib Jabatan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_parent
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_parent
+msgid "Require Manager"
+msgstr "Wajib Manajer"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__require_reason
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__require_reason
+msgid "Require Reason"
+msgstr "Wajib Alasan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Mulai Ulang "
+"Persetujuan'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang'"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__activity_state
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah berlalu\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__terminate
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.res_company_view_form
+msgid "Terminate"
+msgstr "Hentikan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__terminate_career_transition_id
+msgid "Terminate Career Transition"
+msgstr "Transisi Karier Pemberhentian"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_res_company__terminate_transition_type_id
+msgid "Terminate Transition Type"
+msgstr "Jenis Transisi Pemberhentian"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__date_termination
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.hr_employee_view_form
+msgid "Termination Date"
+msgstr "Tanggal Pemberhentian"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draft'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat "
+"menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__limit
+msgid "Transition Limit"
+msgstr "Batas Transisi"
+
+#. module: ssi_hr_career_transition
+#: model_terms:ir.ui.view,arch_db:ssi_hr_career_transition.employee_career_transition_view_search
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan Belum Dibaca"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pembuat dapat berbeda dengan penanggung jawab\n"
+"* Otomatis diisi dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab default dapat diubah."
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab meninjau dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi, peninjau tidak sama dengan penyetuju"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_hr_career_transition
+#: model:res.groups,name:ssi_hr_career_transition.employee_career_transition_viewer_group
+msgid "Viewer"
+msgstr "Peninjau"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields.selection,name:ssi_hr_career_transition.selection__employee_career_transition__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_employee_career_transition_type__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition_type__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,field_description:ssi_hr_career_transition.field_hr_employee__work_information_method
+msgid "Work Information Method"
+msgstr "Metode Informasi Kerja"
+
+#. module: ssi_hr_career_transition
+#: model:ir.model.fields,help:ssi_hr_career_transition.field_employee_career_transition__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
