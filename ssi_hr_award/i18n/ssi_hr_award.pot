@@ -75,6 +75,11 @@ msgid "Activity Type Icon"
 msgstr ""
 
 #. module: ssi_hr_award
+#: model:res.groups,name:ssi_hr_award.hr_award_all_group
+msgid "All"
+msgstr ""
+
+#. module: ssi_hr_award
 #: model:res.groups,name:ssi_hr_award.hr_award_direct_all_subordinate_group
 msgid "All Subordinate"
 msgstr ""
@@ -192,6 +197,11 @@ msgstr ""
 #. module: ssi_hr_award
 #: model:ir.model.fields,field_description:ssi_hr_award.field_hr_award__company_partner_id
 msgid "Company Partner"
+msgstr ""
+
+#. module: ssi_hr_award
+#: model:res.groups,name:ssi_hr_award.hr_award_company_child_group
+msgid "Company and All Child Companies"
 msgstr ""
 
 #. module: ssi_hr_award
