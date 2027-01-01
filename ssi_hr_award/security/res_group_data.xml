@@ -74,4 +74,20 @@
             eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"
         />
 </record>
+
+<record id="hr_award_company_child_group" model="res.groups">
+    <field name="name">Company and All Child Companies</field>
+    <field name="category_id" ref="hr_employee_award_data_ownership_module_category" />
+    <field name="implied_ids" eval="[(4, ref('hr_award_company_group'))]" />
+</record>
+
+<record id="hr_award_all_group" model="res.groups">
+    <field name="name">All</field>
+    <field name="category_id" ref="hr_employee_award_data_ownership_module_category" />
+    <field name="implied_ids" eval="[(4, ref('hr_award_company_child_group'))]" />
+    <field
+            name="users"
+            eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"
+        />
+</record>
 </odoo>

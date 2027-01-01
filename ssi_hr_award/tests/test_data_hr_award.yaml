@@ -233,3 +233,214 @@ scenarios:
         as_user: "outsider"
         expect_error:
           type: "UserError"
+
+  - name: "Award - Child companies group reads allowed companies"
+    steps:
+      - step: "Create company B"
+        action: "create"
+        model: "res.company"
+        save_as: "company_b"
+        values:
+          name: "Test Award Company B"
+
+      - step: "Create manager"
+        action: "create"
+        model: "hr.employee"
+        save_as: "manager"
+        values:
+          name: "Test Award Manager B"
+
+      - step: "Create employee reporting to the manager"
+        action: "create"
+        model: "hr.employee"
+        save_as: "owned_employee"
+        values:
+          name: "Test Award Subordinate B"
+          parent_id: "REC: manager.id"
+
+      - step: "Create child user"
+        action: "create"
+        model: "res.users"
+        save_as: "owner"
+        values:
+          name: "Test Award child User"
+          login: "test.award.child@example.com"
+          company_id: "REF: base.main_company"
+          company_ids: [[6, 0, ["REF: base.main_company", "REC: company_b.id"]]]
+          groups_id:
+            - [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_hr_award.hr_award_company_child_group",
+                ],
+              ]
+
+      - step: "Create award of company B"
+        action: "create"
+        model: "hr.award"
+        save_as: "award_b"
+        context:
+          default_operating_unit_id: false
+        values:
+          company_id: "REC: company_b.id"
+          employee_id: "REC: owned_employee.id"
+          type_id: "REC: award_type.id"
+          reason_ids: "EVAL: [(6, 0, [registry['award_reason'].id])]"
+          date: 2026-01-15
+          date_start: 2026-01-01
+          date_end: 2026-12-31
+
+      - step: "Find the company B award"
+        action: "search"
+        model: "hr.award"
+        as_user: "owner"
+        domain: [["id", "=", "REC: award_b.id"]]
+        save_as: "found_award_b"
+        expect_count: 1
+
+  - name: "Award - All group reads a company outside the user"
+    steps:
+      - step: "Create company C"
+        action: "create"
+        model: "res.company"
+        save_as: "company_c"
+        values:
+          name: "Test Award Company C"
+
+      - step: "Create manager"
+        action: "create"
+        model: "hr.employee"
+        save_as: "manager"
+        values:
+          name: "Test Award Manager C"
+
+      - step: "Create employee reporting to the manager"
+        action: "create"
+        model: "hr.employee"
+        save_as: "owned_employee"
+        values:
+          name: "Test Award Subordinate C"
+          parent_id: "REC: manager.id"
+
+      - step: "Create all user"
+        action: "create"
+        model: "res.users"
+        save_as: "owner"
+        values:
+          name: "Test Award all User"
+          login: "test.award.all@example.com"
+          company_id: "REF: base.main_company"
+          company_ids: [[6, 0, ["REF: base.main_company"]]]
+          groups_id:
+            - [6, 0, ["REF: base.group_user", "REF: ssi_hr_award.hr_award_all_group"]]
+
+      - step: "Create award of company C"
+        action: "create"
+        model: "hr.award"
+        save_as: "award_c"
+        context:
+          default_operating_unit_id: false
+        values:
+          company_id: "REC: company_c.id"
+          employee_id: "REC: owned_employee.id"
+          type_id: "REC: award_type.id"
+          reason_ids: "EVAL: [(6, 0, [registry['award_reason'].id])]"
+          date: 2026-01-15
+          date_start: 2026-01-01
+          date_end: 2026-12-31
+
+      - step: "Find the company C award"
+        action: "search"
+        model: "hr.award"
+        as_user: "owner"
+        domain: [["id", "=", "REC: award_c.id"]]
+        save_as: "found_award_c"
+        expect_count: 1
+
+  - name: "Award - Company group cannot read another company"
+    steps:
+      - step: "Create company D"
+        action: "create"
+        model: "res.company"
+        save_as: "company_d"
+        values:
+          name: "Test Award Company D"
+
+      - step: "Create manager"
+        action: "create"
+        model: "hr.employee"
+        save_as: "manager"
+        values:
+          name: "Test Award Manager D"
+
+      - step: "Create employee reporting to the manager"
+        action: "create"
+        model: "hr.employee"
+        save_as: "owned_employee"
+        values:
+          name: "Test Award Subordinate D"
+          parent_id: "REC: manager.id"
+
+      - step: "Create company user"
+        action: "create"
+        model: "res.users"
+        save_as: "owner"
+        values:
+          name: "Test Award company User"
+          login: "test.award.company@example.com"
+          company_id: "REF: base.main_company"
+          company_ids: [[6, 0, ["REF: base.main_company"]]]
+          groups_id:
+            - [
+                6,
+                0,
+                ["REF: base.group_user", "REF: ssi_hr_award.hr_award_company_group"],
+              ]
+
+      - step: "Create award of own company"
+        action: "create"
+        model: "hr.award"
+        save_as: "award_a"
+        context:
+          default_operating_unit_id: false
+        values:
+          company_id: "REF: base.main_company"
+          employee_id: "REC: owned_employee.id"
+          type_id: "REC: award_type.id"
+          reason_ids: "EVAL: [(6, 0, [registry['award_reason'].id])]"
+          date: 2026-01-15
+          date_start: 2026-01-01
+          date_end: 2026-12-31
+
+      - step: "Create award of company D"
+        action: "create"
+        model: "hr.award"
+        save_as: "award_d"
+        context:
+          default_operating_unit_id: false
+        values:
+          company_id: "REC: company_d.id"
+          employee_id: "REC: owned_employee.id"
+          type_id: "REC: award_type.id"
+          reason_ids: "EVAL: [(6, 0, [registry['award_reason'].id])]"
+          date: 2026-01-15
+          date_start: 2026-01-01
+          date_end: 2026-12-31
+
+      - step: "Find the own company award"
+        action: "search"
+        model: "hr.award"
+        as_user: "owner"
+        domain: [["id", "=", "REC: award_a.id"]]
+        save_as: "found_award_a"
+        expect_count: 1
+
+      - step: "Do not find the company D award"
+        action: "search"
+        model: "hr.award"
+        as_user: "owner"
+        domain: [["id", "=", "REC: award_d.id"]]
+        save_as: "found_award_d"
+        expect_count: 0
