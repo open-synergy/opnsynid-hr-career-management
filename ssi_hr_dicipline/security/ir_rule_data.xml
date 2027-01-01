@@ -107,4 +107,52 @@
     <field name="perm_read" eval="1" />
     <field name="perm_create" eval="0" />
 </record>
+
+<record id="hr_dicipline_companies_rule" model="ir.rule">
+    <field
+            name="name"
+        >Employee Dicipline - Responsible to company and all child companies data</field>
+    <field name="model_id" ref="model_hr_dicipline" />
+    <field name="groups" eval="[(4, ref('hr_dicipline_company_child_group'))]" />
+    <field name="domain_force">[('company_id','in',user.company_ids.ids)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
+
+<record id="hr_dicipline_all_rule" model="ir.rule">
+    <field name="name">Employee Dicipline - Responsible to all data</field>
+    <field name="model_id" ref="model_hr_dicipline" />
+    <field name="groups" eval="[(4, ref('hr_dicipline_all_group'))]" />
+    <field name="domain_force">[(1,'=',1)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
+
+<record id="hr_employee_sanction_companies_rule" model="ir.rule">
+    <field
+            name="name"
+        >Employee Sanction - Responsible to company and all child companies data</field>
+    <field name="model_id" ref="model_hr_employee_sanction" />
+    <field name="groups" eval="[(4, ref('hr_dicipline_company_child_group'))]" />
+    <field name="domain_force">[('company_id','in',user.company_ids.ids)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
+
+<record id="hr_employee_sanction_all_rule" model="ir.rule">
+    <field name="name">Employee Sanction - Responsible to all data</field>
+    <field name="model_id" ref="model_hr_employee_sanction" />
+    <field name="groups" eval="[(4, ref('hr_dicipline_all_group'))]" />
+    <field name="domain_force">[(1,'=',1)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
 </odoo>
