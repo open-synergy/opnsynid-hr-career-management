@@ -1,6 +1,8 @@
 # Visibility of dicipline documents and sanctions per data ownership group.
 # One scenario on purpose: companies and logins are unique, so the fixtures
 # must not be replayed.
+# Documents are created without an operating unit: when the operating unit
+# glue is installed, its record rule would otherwise grant access by unit.
 scenarios:
   - name: "Data ownership: company, child companies and all"
     steps:
@@ -48,6 +50,8 @@ scenarios:
         action: "create"
         model: "hr.dicipline"
         save_as: "dicipline_a"
+        context:
+          default_operating_unit_id: false
         values:
           employee_id: "REC: employee_a.id"
           company_id: "REF: base.main_company"
@@ -76,6 +80,8 @@ scenarios:
         action: "create"
         model: "hr.dicipline"
         save_as: "dicipline_b"
+        context:
+          default_operating_unit_id: false
         values:
           employee_id: "REC: employee_b.id"
           company_id: "REC: company_b.id"
@@ -104,6 +110,8 @@ scenarios:
         action: "create"
         model: "hr.dicipline"
         save_as: "dicipline_c"
+        context:
+          default_operating_unit_id: false
         values:
           employee_id: "REC: employee_c.id"
           company_id: "REC: company_c.id"
