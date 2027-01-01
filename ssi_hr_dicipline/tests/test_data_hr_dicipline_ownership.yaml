@@ -1,0 +1,285 @@
+# Visibility of dicipline documents and sanctions per data ownership group.
+# One scenario on purpose: companies and logins are unique, so the fixtures
+# must not be replayed.
+# Documents are created without an operating unit: when the operating unit
+# glue is installed, its record rule would otherwise grant access by unit.
+scenarios:
+  - name: "Data ownership: company, child companies and all"
+    steps:
+      - step: "Create company B"
+        action: "create"
+        model: "res.company"
+        save_as: "company_b"
+        values:
+          name: "Test Dicipline Company B"
+      - step: "Create company C"
+        action: "create"
+        model: "res.company"
+        save_as: "company_c"
+        values:
+          name: "Test Dicipline Company C"
+      - step: "Create dicipline reason"
+        action: "create"
+        model: "hr.dicipline_reason"
+        save_as: "reason"
+        values:
+          name: "Test Ownership Reason"
+          code: "/"
+      - step: "Create dicipline type"
+        action: "create"
+        model: "hr.dicipline_type"
+        save_as: "type"
+        values:
+          name: "Test Ownership Type"
+          code: "/"
+      - step: "Create sanction type"
+        action: "create"
+        model: "hr.dicipline_sanction_type"
+        save_as: "sanction_type"
+        values:
+          name: "Test Ownership Sanction"
+          code: "/"
+      - step: "Create employee of company A"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee_a"
+        values:
+          name: "Test Ownership Employee A"
+          company_id: "REF: base.main_company"
+      - step: "Create dicipline of company A"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline_a"
+        context:
+          default_operating_unit_id: false
+        values:
+          employee_id: "REC: employee_a.id"
+          company_id: "REF: base.main_company"
+          type_id: "REC: type.id"
+          reason_ids: [[6, 0, ["REC: reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Create sanction of company A"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "sanction_a"
+        values:
+          employee_id: "REC: employee_a.id"
+          sanction_type_id: "REC: sanction_type.id"
+          dicipline_id: "REC: dicipline_a.id"
+          date_start: 2026-01-10
+      - step: "Create employee of company B"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee_b"
+        values:
+          name: "Test Ownership Employee B"
+          company_id: "REC: company_b.id"
+      - step: "Create dicipline of company B"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline_b"
+        context:
+          default_operating_unit_id: false
+        values:
+          employee_id: "REC: employee_b.id"
+          company_id: "REC: company_b.id"
+          type_id: "REC: type.id"
+          reason_ids: [[6, 0, ["REC: reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Create sanction of company B"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "sanction_b"
+        values:
+          employee_id: "REC: employee_b.id"
+          sanction_type_id: "REC: sanction_type.id"
+          dicipline_id: "REC: dicipline_b.id"
+          date_start: 2026-01-10
+      - step: "Create employee of company C"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee_c"
+        values:
+          name: "Test Ownership Employee C"
+          company_id: "REC: company_c.id"
+      - step: "Create dicipline of company C"
+        action: "create"
+        model: "hr.dicipline"
+        save_as: "dicipline_c"
+        context:
+          default_operating_unit_id: false
+        values:
+          employee_id: "REC: employee_c.id"
+          company_id: "REC: company_c.id"
+          type_id: "REC: type.id"
+          reason_ids: [[6, 0, ["REC: reason.id"]]]
+          date: 2026-01-10
+          date_start: 2026-01-10
+          date_end: 2026-02-10
+      - step: "Create sanction of company C"
+        action: "create"
+        model: "hr.employee_sanction"
+        save_as: "sanction_c"
+        values:
+          employee_id: "REC: employee_c.id"
+          sanction_type_id: "REC: sanction_type.id"
+          dicipline_id: "REC: dicipline_c.id"
+          date_start: 2026-01-10
+      - step: "Create user of company_child_group"
+        action: "create"
+        model: "res.users"
+        save_as: "user_child"
+        values:
+          name: "Test Ownership User child"
+          login: "test_ownership_child"
+          company_id: "REF: base.main_company"
+          company_ids: [[6, 0, ["REF: base.main_company", "REC: company_b.id"]]]
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_hr_dicipline.hr_dicipline_company_child_group",
+                ],
+              ],
+            ]
+      - step: "Create employee of the company_child_group user"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee_user_child"
+        values:
+          name: "Test Ownership Employee User child"
+          company_id: "REF: base.main_company"
+          user_id: "REC: user_child.id"
+      - step: "Create user of all_group"
+        action: "create"
+        model: "res.users"
+        save_as: "user_all"
+        values:
+          name: "Test Ownership User all"
+          login: "test_ownership_all"
+          company_id: "REF: base.main_company"
+          company_ids: [[6, 0, ["REF: base.main_company"]]]
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_hr_dicipline.hr_dicipline_all_group",
+                ],
+              ],
+            ]
+      - step: "Create employee of the all_group user"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee_user_all"
+        values:
+          name: "Test Ownership Employee User all"
+          company_id: "REF: base.main_company"
+          user_id: "REC: user_all.id"
+      - step: "Create user of company_group"
+        action: "create"
+        model: "res.users"
+        save_as: "user_company"
+        values:
+          name: "Test Ownership User company"
+          login: "test_ownership_company"
+          company_id: "REF: base.main_company"
+          company_ids: [[6, 0, ["REF: base.main_company", "REC: company_b.id"]]]
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_hr_dicipline.hr_dicipline_company_group",
+                ],
+              ],
+            ]
+      - step: "Create employee of the company_group user"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee_user_company"
+        values:
+          name: "Test Ownership Employee User company"
+          company_id: "REF: base.main_company"
+          user_id: "REC: user_company.id"
+      - step: "child user searches the dicipline of company B"
+        action: "search"
+        model: "hr.dicipline"
+        as_user: "user_child"
+        domain: [["id", "=", "REC: dicipline_b.id"]]
+        save_as: "found_child_dicipline_b"
+        expect_count: 1
+      - step: "child user searches the sanction of company B"
+        action: "search"
+        model: "hr.employee_sanction"
+        as_user: "user_child"
+        domain: [["id", "=", "REC: sanction_b.id"]]
+        save_as: "found_child_sanction_b"
+        expect_count: 1
+      - step: "child user searches the dicipline of company C"
+        action: "search"
+        model: "hr.dicipline"
+        as_user: "user_child"
+        domain: [["id", "=", "REC: dicipline_c.id"]]
+        save_as: "found_child_dicipline_c"
+        expect_count: 0
+      - step: "child user searches the sanction of company C"
+        action: "search"
+        model: "hr.employee_sanction"
+        as_user: "user_child"
+        domain: [["id", "=", "REC: sanction_c.id"]]
+        save_as: "found_child_sanction_c"
+        expect_count: 0
+      - step: "all user searches the dicipline of company C"
+        action: "search"
+        model: "hr.dicipline"
+        as_user: "user_all"
+        domain: [["id", "=", "REC: dicipline_c.id"]]
+        save_as: "found_all_dicipline_c"
+        expect_count: 1
+      - step: "all user searches the sanction of company C"
+        action: "search"
+        model: "hr.employee_sanction"
+        as_user: "user_all"
+        domain: [["id", "=", "REC: sanction_c.id"]]
+        save_as: "found_all_sanction_c"
+        expect_count: 1
+      - step: "company user searches the dicipline of company A"
+        action: "search"
+        model: "hr.dicipline"
+        as_user: "user_company"
+        domain: [["id", "=", "REC: dicipline_a.id"]]
+        save_as: "found_company_dicipline_a"
+        expect_count: 1
+      - step: "company user searches the sanction of company A"
+        action: "search"
+        model: "hr.employee_sanction"
+        as_user: "user_company"
+        domain: [["id", "=", "REC: sanction_a.id"]]
+        save_as: "found_company_sanction_a"
+        expect_count: 1
+      - step: "company user searches the dicipline of company B"
+        action: "search"
+        model: "hr.dicipline"
+        as_user: "user_company"
+        domain: [["id", "=", "REC: dicipline_b.id"]]
+        save_as: "found_company_dicipline_b"
+        expect_count: 0
+      - step: "company user searches the sanction of company B"
+        action: "search"
+        model: "hr.employee_sanction"
+        as_user: "user_company"
+        domain: [["id", "=", "REC: sanction_b.id"]]
+        save_as: "found_company_sanction_b"
+        expect_count: 0
