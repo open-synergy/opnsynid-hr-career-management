@@ -1,0 +1,63 @@
+setup:
+  steps:
+    - step: "Create transition type without limit"
+      action: "create"
+      model: "employee_career_transition_type"
+      save_as: "type_limit"
+      values:
+        name: "Test Limit Message Type"
+        code: "/"
+
+    - step: "Create employee"
+      action: "create"
+      model: "hr.employee"
+      save_as: "employee"
+      values:
+        name: "Test Limit Message Employee"
+
+scenarios:
+  - name: "Confirm beyond the type limit shows the limit in the message"
+    steps:
+      - step: "Create first transition while there is no limit"
+        action: "create"
+        model: "employee_career_transition"
+        save_as: "transition_first"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_limit.id"
+          effective_date: "2026-01-01"
+
+      - step: "Create second transition while there is no limit"
+        action: "create"
+        model: "employee_career_transition"
+        save_as: "transition_second"
+        as_user: "base.user_admin"
+        values:
+          employee_id: "REC: employee.id"
+          type_id: "REC: type_limit.id"
+          effective_date: "2026-02-01"
+
+      - step: "Set the limit of the transition type to one"
+        action: "write"
+        target: "type_limit"
+        values:
+          limit: 1
+
+      - step: "Reload the second transition so it reads the new limit"
+        action: "assert"
+        target: "transition_second"
+        refresh: true
+        asserts:
+          limit:
+            type: "value"
+            expected: 1
+
+      - step: "Reject confirming the second transition"
+        action: "call"
+        target: "transition_second"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        expect_error:
+          type: "ValidationError"
+          message_contains: "exceeded the limit 1"

@@ -559,13 +559,15 @@ class EmployeeCareerTransition(models.Model):
         if self.id != self.employee_id.latest_career_transition_id.id:
             if not self.archieve:
                 if self.state == "done":
-                    error_message = _(
-                        """
+                    error_message = (
+                        _(
+                            """
                     Context: Cancel employee career transition
                     Database ID: %s
                     Problem: Employee career transition is not latest transition
                     Solution: Find and cancel latest transition first
                     """
+                        )
                         % (self.id)
                     )
                     raise ValidationError(error_message)
@@ -617,13 +619,15 @@ class EmployeeCareerTransition(models.Model):
                         lambda x: x.reason_id.id == record.reason_id.id
                     )
                     if len(transition_ids.ids) > record.limit:
-                        error_message = _(
-                            """
+                        error_message = (
+                            _(
+                                """
                         Context: Validation Error
                         Database ID: %s
                         Problem: This transaction has exceeded the limit %s
                         Solution: Change the limit or please contact HR
                         """
+                            )
                             % (record.id, record.limit)
                         )
                         raise ValidationError(error_message)
@@ -632,13 +636,15 @@ class EmployeeCareerTransition(models.Model):
                         lambda x: x.type_id.id == record.type_id.id
                     )
                     if len(transition_ids.ids) > record.limit:
-                        error_message = _(
-                            """
+                        error_message = (
+                            _(
+                                """
                         Context: Validation Error
                         Database ID: %s
                         Problem: This transaction has exceeded the limit %s
                         Solution: Change the limit or please contact HR
                         """
+                            )
                             % (record.id, record.limit)
                         )
                         raise ValidationError(error_message)
@@ -664,25 +670,29 @@ class EmployeeCareerTransition(models.Model):
             if latest_effective_date:
                 if record.archieve:
                     if record.effective_date > latest_effective_date:
-                        error_message = _(
-                            """
+                        error_message = (
+                            _(
+                                """
                         Context: Validation Error
                         Database ID: %s
                         Problem: Effective date on archieve data cannot be greater than %s
                         Solution: Change the effective date or please contact HR
                         """
+                            )
                             % (record.id, latest_effective_date)
                         )
                         raise ValidationError(error_message)
                 else:
                     if record.effective_date < latest_effective_date:
-                        error_message = _(
-                            """
+                        error_message = (
+                            _(
+                                """
                         Context: Validation Error
                         Database ID: %s
                         Problem: Effective date on non-archieve data must be greater than %s
                         Solution: Change the effective date or please contact HR
                         """
+                            )
                             % (record.id, latest_effective_date)
                         )
                         raise ValidationError(error_message)
