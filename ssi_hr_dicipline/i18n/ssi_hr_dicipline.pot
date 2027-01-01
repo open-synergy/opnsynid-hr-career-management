@@ -88,6 +88,11 @@ msgid "Activity Type Icon"
 msgstr ""
 
 #. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_all_group
+msgid "All"
+msgstr ""
+
+#. module: ssi_hr_dicipline
 #: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_direct_all_subordinate_group
 msgid "All Subordinate"
 msgstr ""
@@ -218,6 +223,11 @@ msgstr ""
 #. module: ssi_hr_dicipline
 #: model:ir.model.fields,field_description:ssi_hr_dicipline.field_hr_dicipline__company_partner_id
 msgid "Company Partner"
+msgstr ""
+
+#. module: ssi_hr_dicipline
+#: model:res.groups,name:ssi_hr_dicipline.hr_dicipline_company_child_group
+msgid "Company and All Child Companies"
 msgstr ""
 
 #. module: ssi_hr_dicipline
